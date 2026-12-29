@@ -103,25 +103,25 @@
   }
  },
  "holdout": {
-  "chosen": 8,
+  "chosen": "8.5",
   "early": {
    "open": 270,
-   "stopped": 144,
+   "stopped": 146,
    "winners": 39,
    "missed": 1,
    "never": 231,
-   "right": 143,
-   "saved": 467,
+   "right": 145,
+   "saved": 475,
    "spent": 761
   },
   "late": {
    "open": 331,
-   "stopped": 188,
+   "stopped": 194,
    "winners": 37,
    "missed": 1,
    "never": 294,
-   "right": 187,
-   "saved": 654,
+   "right": 193,
+   "saved": 676,
    "spent": 1054
   },
   "early5": {
@@ -317,6 +317,14 @@
    "successes": 76,
    "saved": 839,
    "spent": 1815
+  },
+  "soft": {
+   "open": 601,
+   "stopped": 352,
+   "missed": 1,
+   "successes": 76,
+   "saved": 1081,
+   "spent": 1815
   }
  },
  "one_low_late": {
@@ -426,5 +434,20 @@
    "n": 46,
    "hits": 30
   }
- ]
+ ],
+ "steps_old": {
+  "bars": [
+   "8.5",
+   "12.5",
+   "27.5"
+  ],
+  "late": {
+   "open": 331,
+   "stopped": 254,
+   "missed": 5,
+   "successes": 37,
+   "saved": 798,
+   "spent": 1054
+  }
+ }
 }

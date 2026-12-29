@@ -6,7 +6,7 @@ import * as c from "../public/core.js";
 
 const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url)));
 const facts = read("../data/facts.json"), { launches } = read("../public/data/launches.json");
-const RULES = { one_low: [[12, 5]], rising: [[12, 5], [24, 10], [36, 20]], one_nine: [[12, 9]], year3_all: [[36, 100]] };
+const RULES = { one_low: [[12, 5]], rising: [[12, 5], [24, 10], [36, 20]], one_nine: [[12, 9]], year3_all: [[36, 100]], soft: [[12, 5], [24, 9], [36, 11]] };
 
 test("same launches", () => assert.equal(launches.length, facts.launches));
 for (const [name, steps] of Object.entries(RULES)) test(`rule ${name}`, () => {

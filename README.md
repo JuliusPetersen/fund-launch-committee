@@ -2,7 +2,7 @@
 
 A product committee has to decide at some point whether to wait any longer for a new fund to reach its target size. This project replays that decision on 697 active funds launched in Spain, closed funds included.
 
-The answer is after about one year. Of 266 funds that held less than €5m on their first birthday, one reached €100m within five years. For the same number of mistakes, a review after one year saves about twice as many fund-years as a review after three years. Three reviews with a rising bar do no better than one.
+The answer is after about one year. Of 266 funds that held less than €5m on their first birthday, one reached €100m within five years. For the same number of mistakes, a review after one year saves about twice as many fund-years as a review after three years. The rising bar with three reviews that I tried did no better than one review at €9m.
 
 An independent work sample by Julius Petersen, December 2026, from public data. Not connected to any fund company or to the CNMV, and not investment advice. Nobody who works at a fund house has checked it yet.
 

@@ -11,10 +11,10 @@ DT, LOW, ALL3, L5 = F["dates"], F["rules"]["one_low"], F["rules"]["year3_all"], 
 B0 = F["bands"][0]
 
 SLIDES = [
-    dict(title="Proposal: review every new active fund once after a year, at 5% of its target",
+    dict(title="Proposal: a first review of every new active fund after one year",
          table=dict(x=0.6, y=1.85, widths=[2.5, 5.9], header=["Rule", "What we agree on"],
                     rows=[["When", "Twelve months after launch"], ["Bar", "5% of the target size, so €5m for a target of €100m"],
-                          ["Below the bar", "Back to the committee: new sales plan with a date, merger or closure"], ["Above the bar", "The fund goes on as planned"]]),
+                          ["Below the bar", "Back to the committee: new sales plan with a date, merger or closure"], ["Above the bar", "Stays in the regular product review"]]),
          text=dict(x=0.6, y=4.75, w=8.2, paras=[
              f"Why after one year: of {B0['n']} funds in Spain that held less than €5m by then, {B0['hits']} reached €100m within five years.",
              "Size opens the discussion. Margin, performance, client promises and the rest of the range decide it."]),
@@ -30,12 +30,12 @@ SLIDES = [
                 f"Another {F['after_60']['low']} funds from below €5m got there later than that.",
                 f"The real targets are not public, so €100m is assumed for all. At €200m the 5% bar stops {F['targets']['200']['missed']} of {F['targets']['200']['winners']} later successes."],
          source=SOURCE + f" {n(F['launches'])} active launches in Spain, closed funds included."),
-    dict(title="Reviewed after about one year, a weak fund costs the least",
+    dict(title="A review after about one year saves the most fund-years",
          chart=dict(x=0.6, y=1.75, w=7.7, h=4.9, label="Fund-years saved by one review, if it may stop no more than one later success", unit="",
                     cats=[f"After {m} months, below €{d['bar']}m" for m, d in DT.items()], vals=[d["saved"] for d in DT.values()], strong=1),
          notes=[f"After six months no bar works. Some later successes still held only €{F['start_6']}m. Fifteen months looks slightly better than twelve, but not when the bar is set on older launches and tested on newer ones ({DT['12']['late_saved']} against {DT['15']['late_saved']}).",
                 f"Closing every fund still short of the target after three years would save {ALL3['saved']} fund-years. The proposed €5m bar after one year saves {LOW['saved']}.",
-                f"Three reviews with a rising bar do no better than one. They save {n(F['rules']['rising']['saved'])} and stop {F['rules']['rising']['missed']} later successes, one review at €9m saves {n(F['rules']['one_nine']['saved'])} and stops {F['rules']['one_nine']['missed']}."],
+                f"Two more reviews did not hold up. Three steps set on older launches stopped {F['steps_old']['late']['missed']} of {F['steps_old']['late']['successes']} later successes on newer ones."],
          source=SOURCE + f" Target €100m. One fund-year is one fund run for one more year, {n(LOW['spent'])} at stake after the first birthday. Assumes that stopped funds close at once."),
     dict(title="The one-year bar holds on newer funds but catches few weak funds at banks",
          table=dict(x=0.6, y=1.85, widths=[4.6, 3.0, 3.6], header=["Bar of €5m after one year", "Later successes stopped", "Stopped, not there in five years"],
@@ -56,6 +56,6 @@ SLIDES = [
                           ["4", "Add margin, closure cost and net flows for every fund below the bar", "Money at stake, and funds that only fell with the market"]]),
          text=dict(x=0.6, y=5.15, w=12.0, paras=[
              "Pass mark I propose: on the launches from 2017 to 2021 the bar stops no more than one later success and saves at least a quarter of the fund-years.",
-             f"The Spanish launches pass, with {of(L5['missed'], L5['successes'])} stopped and {of(L5['saved'], L5['spent'])} fund-years saved. If ours fail, the reviews stay as they are."]),
+             f"The Spanish launches pass. The bar set on the older ones is €{DT['12']['old_bar']}m. On the newer ones it stops {of(DT['12']['late_missed'], L5['successes'])} and saves {of(DT['12']['late_saved'], L5['spent'])} fund-years. If ours fail, the reviews stay as they are."]),
          source="Independent student work by Julius Petersen, December 2026, built with Claude Code. Not connected to any fund company, no investment advice."),
 ]
