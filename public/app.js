@@ -172,8 +172,12 @@ function paint() {
     const gx = px(m), gy = py(floor);
     g2.fillStyle = GATE; g2.fillRect(gx - 4, gy, 8, base - gy);
     g2.beginPath(); g2.arc(gx, gy, i === rule.active ? 11 : 8, 0, 7); g2.fill(); g2.lineWidth = 2; g2.strokeStyle = INK; g2.stroke();
-    const left = m > 40;
-    tag(steps.length > 1 ? `below ${money(floor)}` : `Month ${m}, below ${money(floor)}`, gx + (left ? -18 : 18), Math.min(gy + 5, base - 8), left ? "right" : "left");
+  });
+  // Labels come last and sit above the knobs when there are several gates, so no gate runs through a label.
+  steps.forEach(([m, floor]) => {
+    const gx = px(m), gy = py(floor), left = m > 40;
+    if (steps.length > 1) tag(money(floor), gx, gy - 17, "center");
+    else tag(`Month ${m}, below ${money(floor)}`, gx + (left ? -18 : 18), Math.min(gy + 5, base - 8), left ? "right" : "left");
   });
 }
 function tag(text, x, y, align) {
