@@ -13,7 +13,7 @@ B0 = F["bands"][0]
 SLIDES = [
     dict(title="Proposal: a first review of every new active fund after one year",
          table=dict(x=0.6, y=1.85, widths=[2.5, 5.9], header=["Rule", "What we agree on"],
-                    rows=[["When", "Twelve months after launch"], ["Bar", "5% of the target size, so €5m for a target of €100m"],
+                    rows=[["When", "Twelve months after launch"], ["Bar", "5% of the target size as a starting point, so €5m for a target of €100m"],
                           ["Below the bar", "Back to the committee: new sales plan with a date, merger or closure"], ["Above the bar", "Stays in the regular product review"]]),
          text=dict(x=0.6, y=4.75, w=8.2, paras=[
              f"Why after one year: of {B0['n']} funds in Spain that held less than €5m by then, {B0['hits']} reached €100m within five years.",
