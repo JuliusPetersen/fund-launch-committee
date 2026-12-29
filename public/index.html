@@ -20,7 +20,7 @@
 <main id="main">
 <header class="wrap">
   <h1>When is it fair to judge a new fund?</h1>
-  <p>Every new active fund starts with a target, and at some point a product committee has to decide whether to wait any longer. Take the seat for eight real funds. Then test your rule on <span data-fact="launches">697</span> launches.</p>
+  <p>Every new active fund starts with a target, and at some point a product committee has to decide whether to wait any longer. Take the seat for eight real funds. Then test your rule on all <span data-fact="launches">697</span> launches, or go straight to <a href="#paper-title">the proposal</a>.</p>
 </header>
 
 <section class="first" aria-labelledby="game-title">
@@ -74,8 +74,8 @@
       <fieldset id="gates" hidden><legend>Gate to move</legend><div class="seg">
         <label><input type="radio" name="gate" value="0" checked>First</label><label><input type="radio" name="gate" value="1">Second</label><label><input type="radio" name="gate" value="2">Third</label></div></fieldset>
       <div class="controls">
-        <label><span>Review after <output id="month-out" for="month">12 months</output></span><input id="month" type="range" min="3" max="48" step="1" value="12"></label>
-        <label><span>Stop below <output id="floor-out" for="floor">€5m</output></span><input id="floor" type="range" min="-30" max="200" step="1" value="70"></label>
+        <label for="month"><span>Review after <output id="month-out" for="month">12 months</output></span><input id="month" type="range" min="3" max="48" step="1" value="12"></label>
+        <label for="floor"><span>Stop below <output id="floor-out" for="floor">€5m</output></span><input id="floor" type="range" min="-30" max="200" step="1" value="70"></label>
         <fieldset><legend>Target</legend><div class="seg">
           <label><input type="radio" name="target" value="25">€25m</label><label><input type="radio" name="target" value="50">€50m</label><label><input type="radio" name="target" value="100" checked>€100m</label></div></fieldset>
       </div>
@@ -94,8 +94,8 @@
 
 <section aria-labelledby="paper-title">
   <div class="wrap">
-    <h2 id="paper-title">What I would take to the committee</h2>
-    <p>Let the bar rise with age. Ask for 5% of the target after one year, 10% after two and 20% after three. This makes as many mistakes as one review after three years, and it saves far more time on funds that never get there. The steps at two and three years have a price. They stop <span data-fact="steps.missed" data-word>three</span> more later successes than the first review alone and save another <span data-fact="steps.saved">312</span> fund-years.</p>
+    <h2 id="paper-title">Proposal: let the bar rise with age</h2>
+    <p>Ask for 5% of the target after one year, 10% after two and 20% after three. This makes as many mistakes as one review after three years, and it saves far more time on funds that never get there. The steps at two and three years have a price. They stop <span data-fact="steps.missed" data-word>three</span> more later successes than the first review alone and save another <span data-fact="steps.saved">312</span> fund-years.</p>
     <div class="table scroll">
       <table>
         <caption>Four rules on the same <span data-fact="rules.rising.open">601</span> launches, target €100m</caption>
@@ -109,9 +109,9 @@
       </table>
     </div>
     <div class="two">
-      <div><h3>Where the rule is weak</h3>
+      <div><h3>At banks the bar catches too little</h3>
         <p>Banks and insurers fill new funds faster through their own branches. In that group the €5m bar stopped <span data-fact="kinds.network.5.missed" data-word>no</span> later success, but it caught only <span data-fact="kinds.network.5.right">27</span> of <span data-fact="kinds.network.5.never">114</span> funds that never made it. A house such as DWS probably needs a higher bar, and only its own launches can show how high.</p></div>
-      <div><h3>First step at a fund house</h3>
+      <div><h3>First step: replay it on your own launches</h3>
         <p>List every active launch of the last ten years with its target, its seed money and its assets at each month-end. Replay the rule without the seed money. Then set the bar as high as it goes while it still stops no more than one later success. A fund below the bar gets a decision by the committee, not an automatic closure.</p></div>
     </div>
     <p>The same case as a paper for senior management: <a href="downloads/first-review-of-new-funds.pdf">five slides as PDF</a> or <a href="downloads/first-review-of-new-funds.pptx">as PowerPoint with editable charts</a>.</p>
@@ -124,7 +124,7 @@
     <p>Enter a young fund and see how the most similar launches did. Nothing you type leaves this page.</p>
     <div class="table mine" data-needs-data>
       <div>
-        <label class="field"><span>Months since launch <output id="my-month-out" for="my-month">12 months</output></span><input id="my-month" type="range" min="3" max="36" value="12"></label>
+        <label class="field" for="my-month"><span>Months since launch <output id="my-month-out" for="my-month">12 months</output></span><input id="my-month" type="range" min="3" max="36" value="12"></label>
         <label class="field">Assets today, in € million<input id="my-assets" type="text" inputmode="decimal" value="18" autocomplete="off"></label>
         <label class="field">Target<select id="my-target"><option value="25">€25m</option><option value="50">€50m</option><option value="100" selected>€100m</option></select></label>
       </div>
@@ -143,9 +143,10 @@
       <p>A success is a fund that held €100m at any month-end up to month 60. Of the <span data-fact="launches">697</span> launches, <span data-fact="by_12">82</span> were already there within twelve months.</p></details>
     <details><summary>Does the result hold on newer funds?</summary>
       <p>I set the bar on launches from 2012 to 2016 only. The highest bar that stopped at most one later success there was <span data-fact="holdout.chosen">8</span>% of the target. On launches from 2017 to 2021, which played no part in setting it, the same bar stopped <span data-fact="holdout.late.missed">1</span> of <span data-fact="holdout.late.winners">37</span> later successes and <span data-fact="holdout.late.right">187</span> of <span data-fact="holdout.late.never">294</span> funds that never made it. The proposal uses 5% to leave some room.</p>
+      <p>The later steps of 10% and 20% have not had such a clean test, because I chose them after I had seen all launches. On the launches from 2017 to 2021 the full rising bar stopped <span data-fact="rules_late.rising.missed">3</span> of <span data-fact="rules_late.rising.successes">37</span> later successes and saved <span data-fact="rules_late.rising.saved">702</span> of <span data-fact="rules_late.rising.spent">1,054</span> fund-years.</p>
       <p>One missed success in <span data-fact="floors.5.winners">76</span> is a small number. The true share could be as high as about <span data-fact="upper">7</span>%.</p></details>
-    <details><summary>What I tried and dropped</summary>
-      <p>I expected the number of investors to be a better early sign than assets, because seed money can hide weak demand. It was not. After twelve months assets sort later successes from the rest with a score of <span data-fact="signal.assets">0.90</span>, and the number of investors reaches <span data-fact="signal.holders">0.78</span>. A score of 0.5 is a coin toss and 1 is perfect. Adding investors to assets did not improve the forecast, so the rule uses assets only.</p></details>
+    <details><summary>Why the rule looks at assets and not at investors</summary>
+      <p>The number of investors looked like a better early sign than assets at first, because seed money can hide weak demand. The data said otherwise. After twelve months assets sort later successes from the rest with a score of <span data-fact="signal.assets">0.90</span>, and the number of investors reaches <span data-fact="signal.holders">0.78</span>. A score of 0.5 is a coin toss and 1 is perfect. Adding investors to assets did not improve the forecast, so the rule uses assets only.</p></details>
     <details><summary>Limits</summary>
       <ul class="plain">
         <li>Spain is a market where banks sell most funds. Other countries and other sales channels can differ.</li>
