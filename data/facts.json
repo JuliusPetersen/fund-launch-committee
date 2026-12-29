@@ -1,0 +1,410 @@
+{
+ "first_month": "201201",
+ "last_month": "202608",
+ "months": 176,
+ "launches_all": 1012,
+ "launches": 697,
+ "alive_60": 523,
+ "ever": 158,
+ "by_12": 82,
+ "gone_12": 14,
+ "floors": {
+  "5": {
+   "open": 601,
+   "stopped": 266,
+   "winners": 76,
+   "missed": 1,
+   "never": 525,
+   "right": 265,
+   "saved": 887,
+   "spent": 1815
+  },
+  "10": {
+   "open": 601,
+   "stopped": 365,
+   "winners": 76,
+   "missed": 6,
+   "never": 525,
+   "right": 359,
+   "saved": 1231,
+   "spent": 1815
+  },
+  "15": {
+   "open": 601,
+   "stopped": 415,
+   "winners": 76,
+   "missed": 10,
+   "never": 525,
+   "right": 405,
+   "saved": 1392,
+   "spent": 1815
+  },
+  "20": {
+   "open": 601,
+   "stopped": 455,
+   "winners": 76,
+   "missed": 16,
+   "never": 525,
+   "right": 439,
+   "saved": 1516,
+   "spent": 1815
+  },
+  "25": {
+   "open": 601,
+   "stopped": 486,
+   "winners": 76,
+   "missed": 23,
+   "never": 525,
+   "right": 463,
+   "saved": 1603,
+   "spent": 1815
+  }
+ },
+ "targets": {
+  "25": {
+   "open": 475,
+   "stopped": 97,
+   "winners": 100,
+   "missed": 1,
+   "never": 375,
+   "right": 96,
+   "saved": 278,
+   "spent": 1263
+  },
+  "50": {
+   "open": 549,
+   "stopped": 150,
+   "winners": 87,
+   "missed": 1,
+   "never": 462,
+   "right": 149,
+   "saved": 475,
+   "spent": 1583
+  },
+  "100": {
+   "open": 601,
+   "stopped": 266,
+   "winners": 76,
+   "missed": 1,
+   "never": 525,
+   "right": 265,
+   "saved": 887,
+   "spent": 1815
+  },
+  "200": {
+   "open": 647,
+   "stopped": 365,
+   "winners": 50,
+   "missed": 3,
+   "never": 597,
+   "right": 362,
+   "saved": 1243,
+   "spent": 2073
+  }
+ },
+ "holdout": {
+  "chosen": 8,
+  "early": {
+   "open": 270,
+   "stopped": 144,
+   "winners": 39,
+   "missed": 1,
+   "never": 231,
+   "right": 143,
+   "saved": 467,
+   "spent": 761
+  },
+  "late": {
+   "open": 331,
+   "stopped": 188,
+   "winners": 37,
+   "missed": 1,
+   "never": 294,
+   "right": 187,
+   "saved": 654,
+   "spent": 1054
+  },
+  "early5": {
+   "open": 270,
+   "stopped": 117,
+   "winners": 39,
+   "missed": 1,
+   "never": 231,
+   "right": 116,
+   "saved": 375,
+   "spent": 761
+  },
+  "late5": {
+   "open": 331,
+   "stopped": 149,
+   "winners": 37,
+   "missed": 0,
+   "never": 294,
+   "right": 149,
+   "saved": 512,
+   "spent": 1054
+  }
+ },
+ "kinds": {
+  "network": {
+   "5": {
+    "open": 165,
+    "stopped": 27,
+    "winners": 51,
+    "missed": 0,
+    "never": 114,
+    "right": 27,
+    "saved": 89,
+    "spent": 370
+   },
+   "10": {
+    "open": 165,
+    "stopped": 49,
+    "winners": 51,
+    "missed": 3,
+    "never": 114,
+    "right": 46,
+    "saved": 148,
+    "spent": 370
+   },
+   "25": {
+    "open": 165,
+    "stopped": 93,
+    "winners": 51,
+    "missed": 11,
+    "never": 114,
+    "right": 82,
+    "saved": 266,
+    "spent": 370
+   }
+  },
+  "platform": {
+   "5": {
+    "open": 220,
+    "stopped": 157,
+    "winners": 10,
+    "missed": 0,
+    "never": 210,
+    "right": 157,
+    "saved": 522,
+    "spent": 723
+   },
+   "10": {
+    "open": 220,
+    "stopped": 187,
+    "winners": 10,
+    "missed": 1,
+    "never": 210,
+    "right": 186,
+    "saved": 634,
+    "spent": 723
+   },
+   "25": {
+    "open": 220,
+    "stopped": 209,
+    "winners": 10,
+    "missed": 6,
+    "never": 210,
+    "right": 203,
+    "saved": 696,
+    "spent": 723
+   }
+  },
+  "boutique": {
+   "5": {
+    "open": 216,
+    "stopped": 82,
+    "winners": 15,
+    "missed": 1,
+    "never": 201,
+    "right": 81,
+    "saved": 277,
+    "spent": 722
+   },
+   "10": {
+    "open": 216,
+    "stopped": 129,
+    "winners": 15,
+    "missed": 2,
+    "never": 201,
+    "right": 127,
+    "saved": 449,
+    "spent": 722
+   },
+   "25": {
+    "open": 216,
+    "stopped": 184,
+    "winners": 15,
+    "missed": 6,
+    "never": 201,
+    "right": 178,
+    "saved": 641,
+    "spent": 722
+   }
+  }
+ },
+ "types": {
+  "equity": {
+   "open": 140,
+   "stopped": 52,
+   "winners": 17,
+   "missed": 1,
+   "never": 123,
+   "right": 51,
+   "saved": 164,
+   "spent": 435
+  },
+  "mixed": {
+   "open": 264,
+   "stopped": 146,
+   "winners": 34,
+   "missed": 0,
+   "never": 230,
+   "right": 146,
+   "saved": 515,
+   "spent": 809
+  },
+  "bond": {
+   "open": 69,
+   "stopped": 23,
+   "winners": 11,
+   "missed": 0,
+   "never": 58,
+   "right": 23,
+   "saved": 74,
+   "spent": 197
+  },
+  "flexible": {
+   "open": 128,
+   "stopped": 45,
+   "winners": 14,
+   "missed": 0,
+   "never": 114,
+   "right": 45,
+   "saved": 134,
+   "spent": 374
+  }
+ },
+ "rules": {
+  "one_low": {
+   "open": 601,
+   "stopped": 266,
+   "missed": 1,
+   "successes": 76,
+   "saved": 887,
+   "spent": 1815
+  },
+  "two": {
+   "open": 601,
+   "stopped": 344,
+   "missed": 2,
+   "successes": 76,
+   "saved": 1073,
+   "spent": 1815
+  },
+  "rising": {
+   "open": 601,
+   "stopped": 412,
+   "missed": 4,
+   "successes": 76,
+   "saved": 1199,
+   "spent": 1815
+  },
+  "year2": {
+   "open": 601,
+   "stopped": 322,
+   "missed": 1,
+   "successes": 76,
+   "saved": 806,
+   "spent": 1815
+  },
+  "year3_low": {
+   "open": 601,
+   "stopped": 262,
+   "missed": 0,
+   "successes": 76,
+   "saved": 479,
+   "spent": 1815
+  },
+  "year3": {
+   "open": 601,
+   "stopped": 368,
+   "missed": 4,
+   "successes": 76,
+   "saved": 680,
+   "spent": 1815
+  }
+ },
+ "rules_late": {
+  "rising": {
+   "open": 331,
+   "stopped": 233,
+   "missed": 3,
+   "successes": 37,
+   "saved": 702,
+   "spent": 1054
+  },
+  "year3": {
+   "open": 331,
+   "stopped": 221,
+   "missed": 4,
+   "successes": 37,
+   "saved": 411,
+   "spent": 1054
+  }
+ },
+ "signal": {
+  "assets": 0.9,
+  "holders": 0.78
+ },
+ "upper": 7,
+ "big_jump": 6,
+ "exception": {
+  "id": "4683-0",
+  "name": "TRUE VALUE, FI",
+  "start": "201312",
+  "at12": 4.5,
+  "reached": 45
+ },
+ "house": [
+  "DB TALENTO GESTION FLEXIBLE, FI",
+  "DB TALENTO GESTION CONSERVADORA, FI",
+  "DB TALENTO BOLSA GLOBAL, FI"
+ ],
+ "bands": [
+  {
+   "lo": 0,
+   "hi": 5,
+   "n": 266,
+   "hits": 1
+  },
+  {
+   "lo": 5,
+   "hi": 10,
+   "n": 99,
+   "hits": 5
+  },
+  {
+   "lo": 10,
+   "hi": 25,
+   "n": 121,
+   "hits": 17
+  },
+  {
+   "lo": 25,
+   "hi": 50,
+   "n": 69,
+   "hits": 23
+  },
+  {
+   "lo": 50,
+   "hi": 100,
+   "n": 46,
+   "hits": 30
+  }
+ ],
+ "steps": {
+  "missed": 3,
+  "saved": 312
+ }
+}
