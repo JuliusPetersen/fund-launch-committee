@@ -32,7 +32,7 @@ def main():
     rows = []
     for f in U:
         left = len(f["assets"]) if len(f["assets"]) <= H or (f["gone"] and len(f["assets"]) == H + 1) else None
-        rows.append(dict(i=f["id"], n=f["name"], s=f["start"][:4] + "-" + f["start"][4:],
+        rows.append(dict(i=f["id"], s=f["start"][:4] + "-" + f["start"][4:],
                          b=BUCKETS.index(f["bucket"]), g=KINDS.index(kind(f)), x=int("DEUTSCHE" in f["group"]), a=[int(v // 1e4) for v in f["assets"][: H + 1]], h=f["holders"][: H + 1], d=left))
     ladder = {str(int(S / 1e6)): {str(m): even_odds(U, m, S) for m in range(3, 37)} for S in TARGETS}
     out = ROOT / "public" / "data" / "launches.json"

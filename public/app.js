@@ -97,7 +97,7 @@ function vote(stop) {
   drawCard(true);
   const good = stop !== hit;
   const head = stop ? (hit ? "You stopped a later success" : "Right to stop") : hit ? "Right to keep" : "You kept paying";
-  $("#verdict").replaceChildren(el("p", good ? "good" : "bad", head), el("p", "", outcome(f)), el("p", "who", `${f.n}, CNMV register no. ${f.i.replace("-0", "")}`));
+  $("#verdict").replaceChildren(el("p", good ? "good" : "bad", head), el("p", "", outcome(f)), el("p", "who", `CNMV register no. ${f.i.replace("-0", "")}`));
   $("#votes").hidden = true;
   const next = $("#next");
   next.hidden = false; next.textContent = game.round + 1 === GAME.size ? "See the result" : "Next fund"; next.focus({ preventScroll: true });

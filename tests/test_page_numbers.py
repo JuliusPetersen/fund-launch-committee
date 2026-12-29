@@ -38,7 +38,7 @@ class PageNumbers(unittest.TestCase):
         self.assertGreater(len(p.found), 40)
         for path, word, shown in p.found:
             v = lookup(path)
-            want = WORDS[v] if word else f"{v:.2f}" if isinstance(v, float) else f"{v:,}"
+            want = v if isinstance(v, str) else WORDS[v] if word else f"{v:.2f}" if isinstance(v, float) else f"{v:,}"
             self.assertEqual(shown, want, path)
 
 

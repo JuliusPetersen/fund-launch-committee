@@ -20,7 +20,7 @@
 <main id="main">
 <header class="wrap">
   <h1>When is it fair to judge a new fund?</h1>
-  <p>Every new active fund starts with a target, and at some point a product committee has to decide whether to wait any longer. Take the seat for eight real funds. Then test your rule on all <span data-fact="launches">697</span> launches, or go straight to <a href="#paper-title">the proposal</a>.</p>
+  <p>After about one year, in the Spanish data. Of <span data-fact="floors.5.stopped">266</span> funds that held less than €5m on their first birthday, <span data-fact="floors.5.missed" data-word>one</span> reached €100m within five years. Decide on eight real funds yourself, then test your own rule on all <span data-fact="launches">697</span>. The proposal is also there as <a href="downloads/first-review-of-new-funds.pdf">five slides for a product committee</a>.</p>
 </header>
 
 <section class="first" aria-labelledby="game-title">
@@ -43,32 +43,32 @@
       <div id="result" hidden>
         <h3 tabindex="-1">Your eight decisions</h3>
         <div class="scroll"><table>
-          <thead><tr><th scope="col">Who decided</th><th scope="col">Later successes kept</th><th scope="col">Funds rightly stopped</th><th scope="col">Years paid for funds that never made it</th></tr></thead>
+          <thead><tr><th scope="col">Who decided</th><th scope="col">Later successes kept</th><th scope="col">Funds rightly stopped</th><th scope="col">Years spent on funds that did not get there</th></tr></thead>
           <tbody></tbody>
         </table></div>
         <p>Eight funds are mostly luck. The same decision on every launch comes next.</p>
         <button id="again" type="button">Take eight new funds</button>
       </div>
     </div>
-    <p class="note under">The funds are drawn at random from the Spanish fund register. Three of the eight reached €100m within five years. In reality it was about one in eight (<span data-fact="floors.5.winners">76</span> of <span data-fact="floors.5.open">601</span>), so this hand is kinder than the job.</p>
+    <p class="note under">The funds are drawn at random from the Spanish fund register. Three of the eight reached €100m within five years. In reality it was about one in eight (<span data-fact="floors.5.winners">76</span> of <span data-fact="floors.5.open">601</span>).</p>
   </div>
 </section>
 
 <section aria-labelledby="rule-title">
   <div class="wrap">
     <h2 id="rule-title">A low bar after one year stops almost no later success</h2>
-    <p><span data-fact="floors.5.open">601</span> launches were still below €100m on their first birthday, and <span data-fact="floors.5.winners">76</span> of them got there within five years. Only <span data-fact="floors.5.missed" data-word>one</span> of those <span data-fact="floors.5.winners">76</span> held less than €5m after twelve months. Stopping every fund below that line would also have ended <span data-fact="floors.5.right">265</span> that never made it. Set the bar at €25m and the same review stops <span data-fact="floors.25.missed">23</span> later successes.</p>
+    <p>Of <span data-fact="launches">697</span> launches, <span data-fact="by_12">82</span> had reached €100m within their first year and <span data-fact="gone_12">14</span> had closed. That leaves <span data-fact="floors.5.open">601</span> funds to judge, and <span data-fact="floors.5.winners">76</span> of them got to €100m within five years. A bar of €5m would have stopped <span data-fact="floors.5.missed" data-word>one</span> of those <span data-fact="floors.5.winners">76</span>, and <span data-fact="floors.5.right">265</span> of the <span data-fact="floors.5.never">525</span> that didn't get there. Set the bar at €25m and the same review stops <span data-fact="floors.25.missed">23</span> later successes.</p>
     <div class="table gate" data-needs-data>
       <div>
         <div class="presets" role="group" aria-label="Rules to try">
-          <button type="button" data-rule="[[12,5]]">One year, €5m</button><button type="button" data-rule="[[12,25]]">One year, €25m</button><button type="button" data-rule="[[36,25]]">Three years, €25m</button><button type="button" data-rule="[[12,5],[24,10],[36,20]]">Rising bar</button>
+          <button type="button" data-rule="[[12,5]]">One year, €5m</button><button type="button" data-rule="[[12,25]]">One year, €25m</button><button type="button" data-rule="[[36,14]]">Three years, €14m</button><button type="button" data-rule="[[12,5],[24,10],[36,20]]">Three reviews</button>
         </div>
         <p class="chart-title">Drag the yellow gate. Every line is one fund, and funds that hit the gate are stopped.</p>
         <canvas id="field" role="img" aria-label="Assets of all launches over 60 months with the review gate. The controls and results below give the same information."></canvas>
         <ul class="keys">
           <li><i class="hit"></i>Reached the target</li>
           <li><i class="miss"></i>Stopped by the gate, but reached it later</li>
-          <li><i class="idle"></i>Never reached it</li>
+          <li><i class="idle"></i>Not within five years</li>
         </ul>
       </div>
       <fieldset id="gates" hidden><legend>Gate to move</legend><div class="seg">
@@ -81,8 +81,8 @@
       </div>
       <dl class="sums" aria-live="polite">
         <div class="miss"><dt>later successes stopped by mistake</dt><dd id="n-missed">–</dd></div>
-        <div class="ink"><dt>funds stopped that never made it</dt><dd id="n-right">–</dd></div>
-        <div class="ink"><dt>fund-years saved. One fund-year is one fund run for one more year</dt><dd id="n-years">–</dd></div>
+        <div class="ink"><dt>funds stopped that didn't get there within five years</dt><dd id="n-right">–</dd></div>
+        <div class="ink"><dt>fund-years saved if stopped funds close at once. One fund-year is one fund run for one more year</dt><dd id="n-years">–</dd></div>
       </dl>
       <div class="controls foot">
         <p class="note" id="n-review"></p>
@@ -94,25 +94,32 @@
 
 <section aria-labelledby="paper-title">
   <div class="wrap">
-    <h2 id="paper-title">Proposal: let the bar rise with age</h2>
-    <p>Ask for 5% of the target after one year, 10% after two and 20% after three. This makes as many mistakes as one review after three years, and it saves far more time on funds that never get there. The steps at two and three years have a price. They stop <span data-fact="steps.missed" data-word>three</span> more later successes than the first review alone and save another <span data-fact="steps.saved">312</span> fund-years.</p>
+    <h2 id="paper-title">Proposal: one review after one year, at 5% of the target</h2>
+    <p>A fund below the bar goes back to the committee, which decides between a new sales plan with a date, a merger and a closure. The table shows why one year is a good moment. For each age it takes the highest bar that stops no more than one later success, and counts what that bar would save.</p>
     <div class="table scroll">
       <table>
-        <caption>Four rules on the same <span data-fact="rules.rising.open">601</span> launches, target €100m</caption>
-        <thead><tr><th scope="col">Rule</th><th scope="col">Later successes stopped</th><th scope="col">Fund-years saved</th></tr></thead>
+        <caption>One review at different ages, target €100m, <span data-fact="rules.one_low.spent">1,815</span> fund-years at stake after the first birthday</caption>
+        <thead><tr><th scope="col">Review after</th><th scope="col">Highest bar</th><th scope="col">Later successes stopped</th><th scope="col">Fund-years saved</th></tr></thead>
         <tbody>
-          <tr><th scope="row">One review after three years, stop below €25m</th><td><span data-fact="rules.year3.missed">4</span> of <span data-fact="rules.year3.successes">76</span></td><td><span data-fact="rules.year3.saved">680</span> of <span data-fact="rules.year3.spent">1,815</span></td></tr>
-          <tr><th scope="row">One review after two years, stop below €10m</th><td><span data-fact="rules.year2.missed">1</span> of <span data-fact="rules.year2.successes">76</span></td><td><span data-fact="rules.year2.saved">806</span> of <span data-fact="rules.year2.spent">1,815</span></td></tr>
-          <tr><th scope="row">One review after one year, stop below €5m</th><td><span data-fact="rules.one_low.missed">1</span> of <span data-fact="rules.one_low.successes">76</span></td><td><span data-fact="rules.one_low.saved">887</span> of <span data-fact="rules.one_low.spent">1,815</span></td></tr>
-          <tr class="pick"><th scope="row">Rising bar, €5m, €10m and €20m after one, two and three years</th><td><span data-fact="rules.rising.missed">4</span> of <span data-fact="rules.rising.successes">76</span></td><td><span data-fact="rules.rising.saved">1,199</span> of <span data-fact="rules.rising.spent">1,815</span></td></tr>
+          <tr><th scope="row">9 months</th><td>€<span data-fact="dates.9.bar">3</span>m</td><td><span data-fact="dates.9.missed">0</span></td><td><span data-fact="dates.9.saved">652</span></td></tr>
+          <tr class="pick"><th scope="row">12 months</th><td>€<span data-fact="dates.12.bar">7</span>m</td><td><span data-fact="dates.12.missed">1</span></td><td><span data-fact="dates.12.saved">1,059</span></td></tr>
+          <tr><th scope="row">15 months</th><td>€<span data-fact="dates.15.bar">9.5</span>m</td><td><span data-fact="dates.15.missed">1</span></td><td><span data-fact="dates.15.saved">1,105</span></td></tr>
+          <tr><th scope="row">18 months</th><td>€<span data-fact="dates.18.bar">9.5</span>m</td><td><span data-fact="dates.18.missed">1</span></td><td><span data-fact="dates.18.saved">994</span></td></tr>
+          <tr><th scope="row">24 months</th><td>€<span data-fact="dates.24.bar">11</span>m</td><td><span data-fact="dates.24.missed">1</span></td><td><span data-fact="dates.24.saved">833</span></td></tr>
+          <tr><th scope="row">36 months</th><td>€<span data-fact="dates.36.bar">14</span>m</td><td><span data-fact="dates.36.missed">1</span></td><td><span data-fact="dates.36.saved">555</span></td></tr>
         </tbody>
       </table>
     </div>
+    <p class="note under">After six months no bar works, because some later successes still held only €<span data-fact="start_6">0.3</span>m. Fifteen months saves slightly more than twelve here. With bars set on older launches and tested on newer ones it is the other way round, <span data-fact="dates.12.late_saved">676</span> fund-years after twelve months and <span data-fact="dates.15.late_saved">659</span> after fifteen.</p>
     <div class="two">
-      <div><h3>At banks the bar catches too little</h3>
-        <p>Banks and insurers fill new funds faster through their own branches. In that group the €5m bar stopped <span data-fact="kinds.network.5.missed" data-word>no</span> later success, but it caught only <span data-fact="kinds.network.5.right">27</span> of <span data-fact="kinds.network.5.never">114</span> funds that never made it. A house such as DWS probably needs a higher bar, and only its own launches can show how high.</p></div>
+      <div><h3>Waiting three years costs more than it teaches</h3>
+        <p>Even closing every fund that is still short of €100m after three years would save only <span data-fact="rules.year3_all.saved">839</span> fund-years. The €5m bar after one year saves <span data-fact="rules.one_low.saved">887</span>. I propose €5m and not €7m because one stopped success is a thin basis.</p></div>
+      <div><h3>Three reviews do no better than one</h3>
+        <p>A bar that rises from €5m to €10m and €20m over three years saves <span data-fact="rules.rising.saved">1,199</span> fund-years and stops <span data-fact="rules.rising.missed" data-word>four</span> later successes. A single review after one year at €9m gets <span data-fact="rules.one_nine.saved">1,195</span> and also stops <span data-fact="rules.one_nine.missed" data-word>four</span>.</p></div>
+      <div><h3>At banks the bar catches few weak funds</h3>
+        <p>New funds of banks and insurers fill faster, probably because of their own sales force. In that group the €5m bar stopped <span data-fact="kinds.network.5.missed" data-word>no</span> later success, but only <span data-fact="kinds.network.5.right">27</span> of <span data-fact="kinds.network.5.never">114</span> funds that didn't get there. DWS names Deutsche Bank's Private Bank as its <a href="https://download.dws.com/download/asset/8560611e-a5f4-4d6e-a687-455513c33ab1">largest distribution partner</a>, so its bar may differ too. Only its own launches can show that.</p></div>
       <div><h3>First step: replay it on your own launches</h3>
-        <p>List every active launch of the last ten years with its target, its seed money and its assets at each month-end. Replay the rule without the seed money. Then set the bar as high as it goes while it still stops no more than one later success. A fund below the bar gets a decision by the committee, not an automatic closure.</p></div>
+        <p>List every active launch from 2012 to 2021 with its target, seed money and month-end assets. Set the bar on the older half, without the seed money, and test it on the newer half. Use the rule only if it stops no more than one later success there and saves at least a quarter of the fund-years. The Spanish launches from 2017 to 2021 pass with <span data-fact="one_low_late.missed">0</span> of <span data-fact="one_low_late.successes">37</span> and <span data-fact="one_low_late.saved">512</span> of <span data-fact="one_low_late.spent">1,054</span>.</p></div>
     </div>
     <p>The same case as a paper for senior management: <a href="downloads/first-review-of-new-funds.pdf">five slides as PDF</a> or <a href="downloads/first-review-of-new-funds.pptx">as PowerPoint with editable charts</a>.</p>
   </div>
@@ -140,21 +147,22 @@
     <details><summary>Data and what counts as a launch</summary>
       <p>The Spanish regulator CNMV publishes assets, investors and unit prices of every fund, share class by share class. I used <span data-fact="months">176</span> month-ends from January 2012 to August 2026. The files keep funds that closed later, so failures are not missing.</p>
       <p>A launch is a fund that enters the register after January 2012 and holds money for the first time. Of <span data-fact="launches_all">1,012</span> active launches, <span data-fact="launches">697</span> started early enough to be followed for 60 months. I left out index funds, ETFs, guaranteed and money market funds, funds with a fixed end date, conversions of existing funds, and building blocks for a bank's own managed portfolios.</p>
-      <p>A success is a fund that held €100m at any month-end up to month 60. Of the <span data-fact="launches">697</span> launches, <span data-fact="by_12">82</span> were already there within twelve months.</p></details>
+      <p>A success is a fund that held €100m at any month-end up to month 60. <span data-fact="after_60.all">38</span> of the <span data-fact="floors.5.never">525</span> funds that didn't get there in time reached it later, <span data-fact="after_60.low" data-word>six</span> of them from below €5m.</p>
+      <p>The real target of each fund is not public. I assumed €100m for all of them. With a target of €200m the 5% bar stops <span data-fact="targets.200.missed" data-word>three</span> of <span data-fact="targets.200.winners">50</span> later successes, with €50m <span data-fact="targets.50.missed" data-word>one</span> of <span data-fact="targets.50.winners">87</span>.</p></details>
     <details><summary>Does the result hold on newer funds?</summary>
-      <p>I set the bar on launches from 2012 to 2016 only. The highest bar that stopped at most one later success there was <span data-fact="holdout.chosen">8</span>% of the target. On launches from 2017 to 2021, which played no part in setting it, the same bar stopped <span data-fact="holdout.late.missed">1</span> of <span data-fact="holdout.late.winners">37</span> later successes and <span data-fact="holdout.late.right">187</span> of <span data-fact="holdout.late.never">294</span> funds that never made it. The proposal uses 5% to leave some room.</p>
-      <p>The later steps of 10% and 20% have not had such a clean test, because I chose them after I had seen all launches. On the launches from 2017 to 2021 the full rising bar stopped <span data-fact="rules_late.rising.missed">3</span> of <span data-fact="rules_late.rising.successes">37</span> later successes and saved <span data-fact="rules_late.rising.saved">702</span> of <span data-fact="rules_late.rising.spent">1,054</span> fund-years.</p>
+      <p>I set the bar on launches from 2012 to 2016 only. The highest bar that stopped at most one later success there was <span data-fact="holdout.chosen">8</span>% of the target. On launches from 2017 to 2021, which played no part in setting it, the same bar stopped <span data-fact="holdout.late.missed">1</span> of <span data-fact="holdout.late.winners">37</span> later successes and <span data-fact="holdout.late.right">187</span> of <span data-fact="holdout.late.never">294</span> funds that didn't get there. The proposal uses 5% to leave some room.</p>
+      <p>The best moment for a review holds as well. With bars set on the older launches, a review after twelve months saves the most on the newer ones, <span data-fact="dates.12.late_saved">676</span> fund-years against <span data-fact="dates.24.late_saved">511</span> after two years and <span data-fact="dates.36.late_saved">417</span> after three.</p>
       <p>One missed success in <span data-fact="floors.5.winners">76</span> is a small number. The true share could be as high as about <span data-fact="upper">7</span>%.</p></details>
     <details><summary>Why the rule looks at assets and not at investors</summary>
-      <p>The number of investors looked like a better early sign than assets at first, because seed money can hide weak demand. The data said otherwise. After twelve months assets sort later successes from the rest with a score of <span data-fact="signal.assets">0.90</span>, and the number of investors reaches <span data-fact="signal.holders">0.78</span>. A score of 0.5 is a coin toss and 1 is perfect. Adding investors to assets did not improve the forecast, so the rule uses assets only.</p></details>
+      <p>The number of investors looked like a better early sign than assets at first, because seed money can hide weak demand. The data said otherwise. After twelve months assets sort later successes from the rest with a score of <span data-fact="signal.assets">0.90</span>, and the number of investors reaches <span data-fact="signal.holders">0.78</span>. A score of 0.5 is a coin toss and 1 is perfect. So the rule uses assets only.</p></details>
     <details><summary>Limits</summary>
       <ul class="plain">
         <li>Spain is a market where banks sell most funds. Other countries and other sales channels can differ.</li>
         <li>The replay shows what happened under the decisions managers took at the time. A small fund that got a real sales push might have done better.</li>
         <li>The files don't say whether a fund was merged or liquidated. Some funds may also have grown by taking over another fund. <span data-fact="big_jump">6</span> of the <span data-fact="floors.5.winners">76</span> later successes crossed €100m in a month in which they grew by half or more.</li>
-        <li>Seed money is not marked, so a fund can look bigger than its real demand.</li>
+        <li>Seed money is not marked in the files, so this replay includes it. A fund can look bigger than its real demand.</li>
         <li>Fund-years assume that a fund ends in the month of the review. In practice a merger or closure takes months.</li>
-        <li>Size is one input. Performance, distribution plans, client promises and the rest of the range belong in the decision too.</li>
+        <li>Size is one input. Margin, performance, client promises and the rest of the range belong in the decision too. Assets also move with the market, and the replay does not separate that from new client money.</li>
       </ul></details>
     <details><summary>What exists already</summary>
       <p>ISS Market Intelligence sells data on <a href="https://www.issmarketintelligence.com/resources/run-fund-run-launching-funds-may-be-more-of-a-sprint-than-a-marathon">how many months funds need to reach a size</a>. Broadridge showed that <a href="https://www.broadridge.com/insight-pages/active-etfs-achieving-escape-velocity">active ETFs with a strong first year stay ahead</a>. Morningstar's <a href="https://morningstardirect.morningstar.com/clientcomm/MorningstarFundShutdownModelMethodology.pdf">fund shutdown model</a> leaves out funds younger than five years. Botminds describes <a href="https://www.botminds.ai/solutions/fund-rationalization/survivorship-bias-replay-closed-funds">how a firm can replay a scoring model on its own closed funds</a>. In 24 searches on 29 December 2026 I found no public replay that counts what an early review rule would stop by mistake.</p></details>
@@ -166,7 +174,7 @@
 </main>
 <footer class="wrap">
   <p>By <a href="https://www.linkedin.com/in/julius-petersen-is">Julius Petersen</a>, MSc student at Nova SBE, December 2026.</p>
-  <p class="note">Independent student work. It is not connected to DWS, the CNMV or any fund company named here, and it is not investment advice.</p>
+  <p class="note">Independent student work. It is not connected to DWS, the CNMV or any fund company, and it is not investment advice.</p>
 </footer>
 </body>
 </html>

@@ -1,5 +1,5 @@
 // Pure functions behind the page. No DOM here, so tests/core.test.mjs can run them in Node.
-// A launch: { i, n, s, b, g, a: assets per month of age, h: holders per month of age, d: age when it left or null }
+// A launch: { i, s, b, g, a: assets per month of age, h: holders per month of age, d: age when it left or null }
 // Assets are stored in units of EUR 0.01m, rounded down, so every comparison with a bar stays exact. Age 0 is the first month-end with money in the fund.
 
 export const HORIZON = 60;

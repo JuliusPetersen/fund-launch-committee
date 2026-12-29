@@ -2,7 +2,7 @@
 
 A product committee has to decide at some point whether to wait any longer for a new fund to reach its target size. This project replays that decision on 697 active funds launched in Spain, closed funds included.
 
-A fund that held less than 5% of its target after twelve months almost never got there. Of 76 launches that reached €100m in years two to five, one was below €5m on its first birthday. Stopping every fund below that line would also have ended 265 of the 525 that never made it.
+The answer is after about one year. Of 266 funds that held less than €5m on their first birthday, one reached €100m within five years. For the same number of mistakes, a review after one year saves about twice as many fund-years as a review after three years. Three reviews with a rising bar do no better than one.
 
 An independent work sample by Julius Petersen, December 2026, from public data. Not connected to any fund company or to the CNMV, and not investment advice. Nobody who works at a fund house has checked it yet.
 
@@ -35,9 +35,9 @@ The tests check three things. The rule functions do what they say, the page's ow
 ## Definitions
 
 - **Launch:** a fund that enters the CNMV register after January 2012 and holds money for the first time. Index funds, ETFs, guaranteed, target-return and money market funds, funds with a fixed end date, conversions and building blocks for a bank's own managed portfolios are left out.
-- **Success:** the fund held the target size at any month-end up to month 60.
+- **Success:** the fund held the target size at any month-end up to month 60. The real targets are not public, so €100m is assumed for all funds.
 - **Rule:** at a set age, stop every fund that is alive, has not reached the target yet and holds less than the bar.
-- **Fund-year saved:** one year in which a stopped fund that never reached the target would no longer have been run.
+- **Fund-year saved:** one year, up to month 60, in which a stopped fund that didn't reach the target would no longer have been run.
 
 ## Limits
 
