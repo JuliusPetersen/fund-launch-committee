@@ -3,6 +3,7 @@
 Run: python deck/build.py      needs python-pptx, and Google Chrome for the PDF
 """
 import pathlib, subprocess, tempfile
+from datetime import datetime
 from html import escape
 
 from pptx import Presentation
@@ -89,6 +90,8 @@ def powerpoint():
             box(sl, 9.55, 2.1, 2.95, 0.4, [s["side"]["head"]], 16, bold=True); box(sl, 9.55, 2.65, 2.95, 2.6, s["side"]["paras"])
         box(sl, 0.6, 6.95, 11.3, 0.3, [s["source"]], 11, SOFT); box(sl, 12.2, 6.95, 0.53, 0.3, [str(i)], 11, SOFT, align=PP_ALIGN.RIGHT)
     prs.core_properties.author, prs.core_properties.title = "Julius Petersen", "First review of new active funds"
+    prs.core_properties.last_modified_by = "Julius Petersen"
+    prs.core_properties.created = prs.core_properties.modified = datetime(2026, 12, 29)
     prs.save(OUT / f"{NAME}.pptx")
 
 
